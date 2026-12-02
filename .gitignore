@@ -3,13 +3,14 @@
 .env.*
 !.env.example
 
-# Python virtual environment
+# Virtual environments
 .venv/
 venv/
 
 # Python cache
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # Local databases
 *.db
@@ -23,3 +24,6 @@ dist/
 # IDE
 .vscode/
 .idea/
+
+# Temporary files
+quantboard_structure.txt
